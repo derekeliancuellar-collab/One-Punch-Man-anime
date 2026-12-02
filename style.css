@@ -1,0 +1,279 @@
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Roboto:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #101018;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+/* MENU */
+
+header {
+    height: 75px;
+    width: 100%;
+    padding: 0 5%;
+    background: #191923;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-family: 'Orbitron', sans-serif;
+    color: #ff4b4b;
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ff4b4b;
+}
+
+/* PORTADA */
+
+.hero {
+    width: 100%;
+    min-height: 500px;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    background: linear-gradient(120deg, #171720, #301212);
+}
+
+.hero-text {
+    width: 50%;
+    max-width: 550px;
+}
+
+.tag {
+    color: #ff5555;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.hero h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(35px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: #cccccc;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #e83d3d;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff6262;
+    transform: translateY(-3px);
+}
+
+/* IMAGEN DE PORTADA */
+
+.hero-image {
+    width: 45%;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 15px;
+    border: 2px solid #ff4444;
+    box-shadow: 0 0 30px #ff444433;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* PERSONAJES */
+
+.personajes {
+    padding: 70px 5%;
+    text-align: center;
+}
+
+.personajes h2 {
+    color: #ff4b4b;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin: 15px 0 35px;
+}
+
+/* TARJETAS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    width: 280px;
+    background: #20202b;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    border: 1px solid #333340;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #ff4b4b;
+    box-shadow: 0 10px 25px #ff333322;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.rank {
+    color: #ff5555;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.card h3 {
+    color: #ff83c1;
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.card p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+/* HISTORIA */
+
+.historia {
+    padding: 70px 8%;
+    background: #191923;
+}
+
+.historia-text {
+    max-width: 850px;
+    margin: auto;
+}
+
+.historia h2 {
+    color: #ff4b4b;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.historia p {
+    color: #ccc;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* FINAL */
+
+footer {
+    background: #0a0a0f;
+    color: #777;
+    text-align: center;
+    padding: 25px;
+}
+
+/* CELULAR */
+
+@media (max-width: 750px) {
+
+    header {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 20px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 450px;
+        height: 300px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
